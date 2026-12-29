@@ -1,0 +1,1067 @@
+
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 115.144.8.91 port 80 after 21032 ms: Timed out
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 115.144.8.91 port 80 after 21049 ms: Timed out
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 115.144.8.91 port 80 after 21031 ms: Timed out
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 115.144.8.91 port 80 after 21035 ms: Timed out
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 115.144.8.91 port 80 after 21044 ms: Timed out
+Erro na requisição: Failed to connect to 115.144.8.91 port 80 after 21042 ms: Timed out
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Recv failure: Connection was reset
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 115.144.8.91 port 80 after 21022 ms: Timed out
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 503 from proxy after CONNECT
+Erro na requisição: Failed to connect to 115.144.8.91 port 80 after 21025 ms: Timed out
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 115.144.8.91 port 80 after 21043 ms: Timed out
+Erro na requisição: Failed to connect to 115.144.8.91 port 80 after 21038 ms: Timed out
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 115.144.8.91 port 80 after 21051 ms: Timed out
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 115.144.8.91 port 80 after 21024 ms: Timed out
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 115.144.8.91 port 80 after 21043 ms: Timed out
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Failed to connect to 115.144.8.91 port 80 after 21034 ms: Timed out
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 115.144.8.91 port 80 after 21041 ms: Timed out
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 503 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Recv failure: Connection was reset
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 503 from proxy after CONNECT
+Erro na requisição: Received HTTP code 403 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Failed to connect to 115.144.8.91 port 80 after 21048 ms: Timed out
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Recv failure: Connection was reset
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Recv failure: Connection was reset
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 115.144.8.91 port 80 after 21020 ms: Timed out
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: error:0A00010B:SSL routines::wrong version number
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Proxy CONNECT aborted
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Recv failure: Connection was reset
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Proxy CONNECT aborted
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Proxy CONNECT aborted
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Proxy CONNECT aborted
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 504 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Recv failure: Connection was reset
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Failed to connect to 176.100.216.154 port 8087 after 21044 ms: Timed out
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Proxy CONNECT aborted
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 103.176.108.1 port 1337 after 21063 ms: Timed out
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Proxy CONNECT aborted
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Recv failure: Connection was reset
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: OpenSSL SSL_connect: Connection was reset in connection to exemplo.com:443 
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 503 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: OpenSSL SSL_connect: SSL_ERROR_ZERO_RETURN in connection to exemplo.com:443 
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 117.54.114.100 port 80 after 21055 ms: Timed out
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 41.65.236.43 port 1981 after 21042 ms: Timed out
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 403 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Proxy CONNECT aborted
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 152.32.207.95 port 80 after 21028 ms: Timed out
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Failed to connect to 157.245.119.97 port 8888 after 21029 ms: Timed out
+Erro na requisição: Failed to connect to 96.113.159.162 port 80 after 21037 ms: Timed out
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 45.235.196.40 port 80 after 21046 ms: Timed out
+Erro na requisição: Proxy CONNECT aborted
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: SSL certificate problem: self-signed certificate in certificate chain
+Erro na requisição: Received HTTP code 302 from proxy after CONNECT
+Erro na requisição: Failed to connect to 64.225.90.237 port 9998 after 21041 ms: Timed out
+Erro na requisição: Failed to connect to 167.99.249.210 port 8888 after 3334 ms: Connection refused
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 65.108.9.181 port 80 after 21032 ms: Timed out
+Erro na requisição: Failed to connect to 134.122.13.148 port 8080 after 21040 ms: Timed out
+Erro na requisição: Failed to connect to 198.50.214.66 port 3129 after 2831 ms: Connection refused
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Failed to connect to 134.122.79.204 port 8080 after 21031 ms: Timed out
+Erro na requisição: Received HTTP code 404 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 165.22.249.69 port 8888 after 3882 ms: Connection refused
+Erro na requisição: Failed to connect to 164.68.110.122 port 9998 after 21043 ms: Timed out
+Erro na requisição: Failed to connect to 103.217.156.126 port 8080 after 4387 ms: Connection refused
+Erro na requisição: Failed to connect to 102.177.105.30 port 80 after 21048 ms: Timed out
+Erro na requisição: Received HTTP code 503 from proxy after CONNECT
+Erro na requisição: Received HTTP code 403 from proxy after CONNECT
+Erro na requisição: Failed to connect to 78.46.188.22 port 80 after 21045 ms: Timed out
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 64.225.10.118 port 9993 after 21027 ms: Timed out
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 192.248.137.99 port 3128 after 21021 ms: Timed out
+Erro na requisição: Received HTTP code 503 from proxy after CONNECT
+Erro na requisição: Proxy CONNECT aborted due to timeout
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Proxy CONNECT aborted
+Erro na requisição: Failed to connect to 35.230.35.229 port 8888 after 21032 ms: Timed out
+Erro na requisição: Received HTTP code 503 from proxy after CONNECT
+Erro na requisição: Proxy CONNECT aborted
+Erro na requisição: Received HTTP code 403 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 503 from proxy after CONNECT
+Erro na requisição: Proxy CONNECT aborted
+Erro na requisição: Proxy CONNECT aborted
+Erro na requisição: Failed to connect to 194.5.163.20 port 8080 after 21015 ms: Timed out
+Erro na requisição: Proxy CONNECT aborted
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Failed to connect to 64.225.14.211 port 9998 after 21043 ms: Timed out
+Erro na requisição: Received HTTP code 405 from proxy after CONNECT
+Erro na requisição: Received HTTP code 504 from proxy after CONNECT
+Erro na requisição: Failed to connect to 117.54.114.100 port 80 after 21051 ms: Timed out
+Erro na requisição: Failed to connect to 51.161.116.4 port 3128 after 21042 ms: Timed out
+Erro na requisição: Failed to connect to 206.189.47.30 port 9998 after 3881 ms: Connection refused
+Erro na requisição: Failed to connect to 104.45.128.122 port 80 after 21023 ms: Timed out
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Failed to connect to 103.235.67.190 port 8080 after 21032 ms: Timed out
+Erro na requisição: Proxy CONNECT aborted
+Erro na requisição: Failed to connect to 165.22.213.6 port 8888 after 3842 ms: Connection refused
+Erro na requisição: Failed to connect to 94.232.56.4 port 8080 after 3425 ms: Connection refused
+Erro na requisição: OpenSSL SSL_connect: Connection was reset in connection to exemplo.com:443 
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Failed to connect to 157.245.119.97 port 8888 after 21028 ms: Timed out
+Erro na requisição: Failed to connect to 49.249.155.8 port 80 after 21043 ms: Timed out
+Erro na requisição: Failed to connect to 64.225.10.111 port 9993 after 2922 ms: Connection refused
+Erro na requisição: Failed to connect to 141.147.9.254 port 80 after 21042 ms: Timed out
+Erro na requisição: OpenSSL SSL_connect: SSL_ERROR_ZERO_RETURN in connection to exemplo.com:443 
+Erro na requisição: Failed to connect to 45.235.196.40 port 80 after 21029 ms: Timed out
+Erro na requisição: Received HTTP code 503 from proxy after CONNECT
+Erro na requisição: Failed to connect to 51.83.237.222 port 3128 after 21031 ms: Timed out
+Erro na requisição: Failed to connect to 64.225.90.237 port 9998 after 21043 ms: Timed out
+Erro na requisição: Failed to connect to 167.99.249.210 port 8888 after 3376 ms: Connection refused
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 45.64.99.194 port 80 after 21035 ms: Timed out
+Erro na requisição: Failed to connect to 193.41.88.45 port 80 after 3787 ms: Connection refused
+Erro na requisição: Failed to connect to 192.241.209.82 port 3128 after 3075 ms: Connection refused
+Erro na requisição: Failed to connect to 134.122.13.148 port 8080 after 21043 ms: Timed out
+Erro na requisição: Failed to connect to 198.50.214.66 port 3129 after 2816 ms: Connection refused
+Erro na requisição: Failed to connect to 123.108.244.103 port 80 after 21054 ms: Timed out
+Erro na requisição: Received HTTP code 503 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 134.122.79.204 port 8080 after 21030 ms: Timed out
+Erro na requisição: Failed to connect to 165.22.249.69 port 8888 after 4138 ms: Connection refused
+Erro na requisição: Failed to connect to 165.22.241.213 port 8888 after 21039 ms: Timed out
+Erro na requisição: Failed to connect to 181.167.81.69 port 8080 after 21059 ms: Timed out
+Erro na requisição: Proxy CONNECT aborted
+Erro na requisição: Failed to connect to 164.68.110.122 port 9998 after 21035 ms: Timed out
+Erro na requisição: Failed to connect to 103.217.156.126 port 8080 after 4322 ms: Connection refused
+Erro na requisição: Failed to connect to 161.35.124.109 port 8888 after 21029 ms: Timed out
+Erro na requisição: Failed to connect to 103.180.125.61 port 3128 after 21054 ms: Timed out
+Erro na requisição: Recv failure: Connection was reset
+Erro na requisição: Failed to connect to 102.177.105.30 port 80 after 21034 ms: Timed out
+Erro na requisição: Failed to connect to 167.71.106.103 port 8888 after 21044 ms: Timed out
+Erro na requisição: Failed to connect to 159.203.58.143 port 3128 after 3179 ms: Connection refused
+Erro na requisição: Failed to connect to 64.225.10.114 port 9993 after 3007 ms: Connection refused
+Erro na requisição: Failed to connect to 103.176.108.1 port 1337 after 21041 ms: Timed out
+Erro na requisição: Failed to connect to 78.46.188.22 port 80 after 21040 ms: Timed out
+Erro na requisição: Failed to connect to 195.123.211.84 port 8080 after 21037 ms: Timed out
+Erro na requisição: Failed to connect to 64.225.10.118 port 9993 after 21030 ms: Timed out
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 154.92.106.81 port 8080 after 21031 ms: Timed out
+Erro na requisição: Recv failure: Connection was reset
+Erro na requisição: Received HTTP code 403 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Failed to connect to 192.248.137.99 port 3128 after 21038 ms: Timed out
+Erro na requisição: Failed to connect to 35.193.151.154 port 8888 after 21047 ms: Timed out
+Erro na requisição: Received HTTP code 405 from proxy after CONNECT
+Erro na requisição: Failed to connect to 96.113.159.162 port 80 after 21021 ms: Timed out
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 35.230.35.229 port 8888 after 21029 ms: Timed out
+Erro na requisição: Proxy CONNECT aborted
+Erro na requisição: Failed to connect to 194.110.160.242 port 8080 after 21025 ms: Timed out
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: SSL certificate problem: self-signed certificate in certificate chain
+Erro na requisição: Received HTTP code 302 from proxy after CONNECT
+Erro na requisição: Failed to connect to 194.5.163.20 port 8080 after 21030 ms: Timed out
+Erro na requisição: Failed to connect to 185.14.112.25 port 8080 after 21030 ms: Timed out
+Erro na requisição: Failed to connect to 65.108.9.181 port 80 after 21027 ms: Timed out
+Erro na requisição: Failed to connect to 51.222.10.232 port 80 after 2775 ms: Connection refused
+Erro na requisição: Failed to connect to 64.225.14.211 port 9998 after 21050 ms: Timed out
+Erro na requisição: Received HTTP code 405 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 404 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Recv failure: Connection was reset
+Erro na requisição: Failed to connect to 66.42.98.229 port 3128 after 21038 ms: Timed out
+Erro na requisição: Failed to connect to 51.161.116.4 port 3128 after 21069 ms: Timed out
+Erro na requisição: Failed to connect to 206.189.47.30 port 9998 after 3949 ms: Connection refused
+Erro na requisição: Received HTTP code 504 from proxy after CONNECT
+Erro na requisição: Failed to connect to 68.183.123.144 port 8888 after 21064 ms: Timed out
+Erro na requisição: Failed to connect to 103.235.67.190 port 8080 after 21035 ms: Timed out
+Erro na requisição: Failed to connect to 165.22.213.6 port 8888 after 3877 ms: Connection refused
+Erro na requisição: Failed to connect to 185.49.56.133 port 80 after 21032 ms: Timed out
+Erro na requisição: Failed to connect to 94.232.56.4 port 8080 after 3454 ms: Connection refused
+Erro na requisição: Failed to connect to 209.97.150.168 port 3128 after 21036 ms: Timed out
+Erro na requisição: Failed to connect to 49.249.155.8 port 80 after 21022 ms: Timed out
+Erro na requisição: Failed to connect to 64.225.10.111 port 9993 after 2888 ms: Connection refused
+Erro na requisição: Failed to connect to 68.183.213.94 port 8888 after 3598 ms: Connection refused
+Erro na requisição: Received HTTP code 503 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Failed to connect to 51.83.237.222 port 3128 after 21027 ms: Timed out
+Erro na requisição: Failed to connect to 157.245.3.62 port 3128 after 21041 ms: Timed out
+Erro na requisição: Failed to connect to 45.64.99.194 port 80 after 21049 ms: Timed out
+Erro na requisição: Failed to connect to 185.206.194.106 port 8080 after 21037 ms: Timed out
+Erro na requisição: Failed to connect to 193.41.88.45 port 80 after 3417 ms: Connection refused
+Erro na requisição: Failed to connect to 46.4.96.137 port 80 after 3325 ms: Connection refused
+Erro na requisição: Failed to connect to 192.241.209.82 port 3128 after 3068 ms: Connection refused
+Erro na requisição: Failed to connect to 95.216.109.125 port 3128 after 21046 ms: Timed out
+Erro na requisição: Failed to connect to 123.108.244.103 port 80 after 21051 ms: Timed out
+Erro na requisição: Received HTTP code 503 from proxy after CONNECT
+Erro na requisição: Failed to connect to 185.183.19.132 port 80 after 21041 ms: Timed out
+Erro na requisição: Failed to connect to 165.22.241.213 port 8888 after 21056 ms: Timed out
+Erro na requisição: Failed to connect to 176.100.216.154 port 8087 after 21023 ms: Timed out
+Erro na requisição: Failed to connect to 167.99.72.47 port 8888 after 21034 ms: Timed out
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 161.35.124.109 port 8888 after 21036 ms: Timed out
+Erro na requisição: Proxy CONNECT aborted
+Erro na requisição: Recv failure: Connection was reset
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Proxy CONNECT aborted
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Proxy CONNECT aborted
+Erro na requisição: Failed to connect to 157.230.255.244 port 8080 after 21040 ms: Timed out
+Erro na requisição: Failed to connect to 167.71.106.103 port 8888 after 21046 ms: Timed out
+Erro na requisição: Failed to connect to 159.203.58.143 port 3128 after 3013 ms: Connection refused
+Erro na requisição: Failed to connect to 64.225.10.114 port 9993 after 2931 ms: Connection refused
+Erro na requisição: Failed to connect to 157.245.119.97 port 8888 after 21044 ms: Timed out
+Erro na requisição: Failed to connect to 13.57.251.126 port 8888 after 21037 ms: Timed out
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 195.123.211.84 port 8080 after 21051 ms: Timed out
+Erro na requisição: Failed to connect to 45.235.196.40 port 80 after 21044 ms: Timed out
+Erro na requisição: Failed to connect to 91.108.166.98 port 8080 after 21052 ms: Timed out
+Erro na requisição: Failed to connect to 154.92.106.81 port 8080 after 21042 ms: Timed out
+Erro na requisição: Failed to connect to 64.225.90.237 port 9998 after 21047 ms: Timed out
+Erro na requisição: Failed to connect to 45.230.117.2 port 80 after 21051 ms: Timed out
+Erro na requisição: Failed to connect to 167.99.249.210 port 8888 after 3362 ms: Connection refused
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 35.193.151.154 port 8888 after 21040 ms: Timed out
+Erro na requisição: Received HTTP code 405 from proxy after CONNECT
+Erro na requisição: Failed to connect to 134.209.60.68 port 8888 after 21038 ms: Timed out
+Erro na requisição: Proxy CONNECT aborted due to timeout
+Erro na requisição: Failed to connect to 134.122.13.148 port 8080 after 21031 ms: Timed out
+Erro na requisição: Received HTTP code 403 from proxy after CONNECT
+Erro na requisição: Failed to connect to 198.50.214.66 port 3129 after 2796 ms: Connection refused
+Erro na requisição: Failed to connect to 194.110.160.242 port 8080 after 21036 ms: Timed out
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 34.83.185.63 port 8888 after 21044 ms: Timed out
+Erro na requisição: Failed to connect to 134.122.79.204 port 8080 after 21057 ms: Timed out
+Erro na requisição: Failed to connect to 165.22.249.69 port 8888 after 3909 ms: Connection refused
+Erro na requisição: Failed to connect to 185.14.112.25 port 8080 after 21023 ms: Timed out
+Erro na requisição: Failed to connect to 51.222.10.232 port 80 after 2782 ms: Connection refused
+Erro na requisição: Failed to connect to 159.203.91.6 port 8080 after 21040 ms: Timed out
+Erro na requisição: Proxy CONNECT aborted
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Failed to connect to 164.68.110.122 port 9998 after 21041 ms: Timed out
+Erro na requisição: Failed to connect to 66.42.98.229 port 3128 after 21053 ms: Timed out
+Erro na requisição: Failed to connect to 103.217.156.126 port 8080 after 9743 ms: Timed out
+Erro na requisição: Failed to connect to 186.226.209.122 port 8080 after 21037 ms: Timed out
+Erro na requisição: Failed to connect to 68.183.123.144 port 8888 after 21037 ms: Timed out
+Erro na requisição: Failed to connect to 102.177.105.30 port 80 after 21046 ms: Timed out
+Erro na requisição: Failed to connect to 165.22.249.73 port 8888 after 21032 ms: Timed out
+Erro na requisição: Received HTTP code 504 from proxy after CONNECT
+Erro na requisição: Failed to connect to 185.49.56.133 port 80 after 21049 ms: Timed out
+Erro na requisição: Failed to connect to 78.46.188.22 port 80 after 21049 ms: Timed out
+Erro na requisição: Failed to connect to 159.203.94.150 port 3128 after 21049 ms: Timed out
+Erro na requisição: Failed to connect to 68.183.71.39 port 8888 after 3375 ms: Connection refused
+Erro na requisição: Failed to connect to 209.97.150.168 port 3128 after 21035 ms: Timed out
+Erro na requisição: Failed to connect to 68.183.213.94 port 8888 after 3878 ms: Connection refused
+Erro na requisição: Failed to connect to 64.225.10.118 port 9993 after 21041 ms: Timed out
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 194.124.81.240 port 8080 after 21056 ms: Timed out
+Erro na requisição: Failed to connect to 167.99.249.210 port 8080 after 3334 ms: Connection refused
+Erro na requisição: Failed to connect to 157.245.3.62 port 3128 after 21035 ms: Timed out
+Erro na requisição: Failed to connect to 192.248.137.99 port 3128 after 21036 ms: Timed out
+Erro na requisição: Failed to connect to 157.230.255.244 port 8888 after 21029 ms: Timed out
+Erro na requisição: Received HTTP code 503 from proxy after CONNECT
+Erro na requisição: Failed to connect to 185.206.194.106 port 8080 after 21042 ms: Timed out
+Erro na requisição: Failed to connect to 35.230.35.229 port 8888 after 21055 ms: Timed out
+Erro na requisição: Failed to connect to 46.4.96.137 port 80 after 3366 ms: Connection refused
+Erro na requisição: Failed to connect to 66.42.99.197 port 3128 after 21033 ms: Timed out
+Erro na requisição: Failed to connect to 194.5.163.20 port 8080 after 21030 ms: Timed out
+Erro na requisição: Failed to connect to 95.216.109.125 port 3128 after 21040 ms: Timed out
+Erro na requisição: Failed to connect to 167.99.72.47 port 8080 after 21049 ms: Timed out
+Erro na requisição: Failed to connect to 64.225.14.211 port 9998 after 21031 ms: Timed out
+Erro na requisição: Failed to connect to 185.183.19.132 port 80 after 21039 ms: Timed out
+Erro na requisição: Received HTTP code 405 from proxy after CONNECT
+Erro na requisição: Received HTTP code 503 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 134.122.13.148 port 8888 after 21042 ms: Timed out
+Erro na requisição: Failed to connect to 162.214.92.211 port 3128 after 3117 ms: Connection refused
+Erro na requisição: Failed to connect to 167.99.249.210 port 3128 after 3340 ms: Connection refused
+Erro na requisição: Failed to connect to 167.99.72.47 port 8888 after 21038 ms: Timed out
+Erro na requisição: Failed to connect to 51.161.116.4 port 3128 after 21052 ms: Timed out
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 181.167.81.69 port 8080 after 21035 ms: Timed out
+Erro na requisição: Failed to connect to 206.189.47.30 port 9998 after 3876 ms: Connection refused
+Erro na requisição: Proxy CONNECT aborted
+Erro na requisição: Failed to connect to 51.38.85.90 port 3128 after 21035 ms: Timed out
+Erro na requisição: Failed to connect to 157.230.255.244 port 8080 after 21027 ms: Timed out
+Erro na requisição: Failed to connect to 103.235.67.190 port 8080 after 21034 ms: Timed out
+Erro na requisição: Failed to connect to 103.180.125.61 port 3128 after 21022 ms: Timed out
+Erro na requisição: Recv failure: Connection was reset
+Erro na requisição: Failed to connect to 165.22.213.6 port 8888 after 3881 ms: Connection refused
+Erro na requisição: Failed to connect to 94.232.56.4 port 8080 after 3420 ms: Connection refused
+Erro na requisição: Failed to connect to 66.42.99.198 port 3128 after 21052 ms: Timed out
+Erro na requisição: Failed to connect to 13.57.251.126 port 8888 after 21043 ms: Timed out
+Erro na requisição: Proxy CONNECT aborted
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 49.249.155.8 port 80 after 21049 ms: Timed out
+Erro na requisição: Failed to connect to 207.180.210.103 port 80 after 21045 ms: Timed out
+Erro na requisição: Failed to connect to 64.225.10.111 port 9993 after 3067 ms: Connection refused
+Erro na requisição: Failed to connect to 206.189.47.30 port 8888 after 3916 ms: Connection refused
+Erro na requisição: Failed to connect to 91.108.166.98 port 8080 after 21040 ms: Timed out
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Proxy CONNECT aborted
+Erro na requisição: Failed to connect to 51.83.237.222 port 3128 after 21033 ms: Timed out
+Erro na requisição: Failed to connect to 45.230.117.2 port 80 after 21067 ms: Timed out
+Erro na requisição: Failed to connect to 45.64.99.194 port 80 after 21042 ms: Timed out
+Erro na requisição: Failed to connect to 193.41.88.45 port 80 after 3434 ms: Connection refused
+Erro na requisição: Received HTTP code 503 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Failed to connect to 192.241.209.82 port 3128 after 3095 ms: Connection refused
+Erro na requisição: Failed to connect to 134.209.60.68 port 8888 after 21019 ms: Timed out
+Erro na requisição: Failed to connect to 123.108.244.103 port 80 after 21021 ms: Timed out
+Erro na requisição: Failed to connect to 34.83.185.63 port 8888 after 21045 ms: Timed out
+Erro na requisição: Failed to connect to 165.22.241.213 port 8888 after 21048 ms: Timed out
+Erro na requisição: Failed to connect to 159.203.91.6 port 8080 after 21035 ms: Timed out
+Erro na requisição: Failed to connect to 161.35.124.109 port 8888 after 21053 ms: Timed out
+Erro na requisição: Failed to connect to 186.226.209.122 port 8080 after 21040 ms: Timed out
+Erro na requisição: Received HTTP code 503 from proxy after CONNECT
+Erro na requisição: Recv failure: Connection was reset
+Erro na requisição: Proxy CONNECT aborted
+Erro na requisição: Failed to connect to 167.71.106.103 port 8888 after 21045 ms: Timed out
+Erro na requisição: Failed to connect to 165.22.249.73 port 8888 after 21029 ms: Timed out
+Erro na requisição: Failed to connect to 159.203.58.143 port 3128 after 3035 ms: Connection refused
+Erro na requisição: Failed to connect to 64.225.10.114 port 9993 after 3262 ms: Connection refused
+Erro na requisição: Proxy CONNECT aborted
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Failed to connect to 159.203.94.150 port 3128 after 21034 ms: Timed out
+Erro na requisição: Proxy CONNECT aborted
+Erro na requisição: Failed to connect to 68.183.71.39 port 8888 after 3380 ms: Connection refused
+Erro na requisição: Failed to connect to 195.123.211.84 port 8080 after 21036 ms: Timed out
+Erro na requisição: Failed to connect to 104.45.128.122 port 80 after 21026 ms: Timed out
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 194.124.81.240 port 8080 after 21036 ms: Timed out
+Erro na requisição: Failed to connect to 154.92.106.81 port 8080 after 21046 ms: Timed out
+Erro na requisição: Failed to connect to 167.99.249.210 port 8080 after 3325 ms: Connection refused
+Erro na requisição: Received HTTP code 500 from proxy after CONNECT
+Erro na requisição: Proxy CONNECT aborted
+Erro na requisição: Failed to connect to 35.193.151.154 port 8888 after 21020 ms: Timed out
+Erro na requisição: Received HTTP code 405 from proxy after CONNECT
+Erro na requisição: Failed to connect to 157.230.255.244 port 8888 after 21018 ms: Timed out
+Erro na requisição: Failed to connect to 157.245.119.97 port 8888 after 21032 ms: Timed out
+Erro na requisição: Failed to connect to 194.110.160.242 port 8080 after 21048 ms: Timed out
+Erro na requisição: Failed to connect to 66.42.99.197 port 3128 after 21023 ms: Timed out
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 45.235.196.40 port 80 after 21044 ms: Timed out
+Erro na requisição: Failed to connect to 167.99.72.47 port 8080 after 21048 ms: Timed out
+Erro na requisição: Failed to connect to 185.14.112.25 port 8080 after 21019 ms: Timed out
+Erro na requisição: Failed to connect to 51.222.10.232 port 80 after 2794 ms: Connection refused
+Erro na requisição: Failed to connect to 64.225.90.237 port 9998 after 21037 ms: Timed out
+Erro na requisição: Failed to connect to 167.99.249.210 port 8888 after 3350 ms: Connection refused
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 134.122.13.148 port 8888 after 21034 ms: Timed out
+Erro na requisição: Failed to connect to 162.214.92.211 port 3128 after 3109 ms: Connection refused
+Erro na requisição: Failed to connect to 66.42.98.229 port 3128 after 21051 ms: Timed out
+Erro na requisição: Failed to connect to 167.99.249.210 port 3128 after 3348 ms: Connection refused
+Erro na requisição: Failed to connect to 134.122.13.148 port 8080 after 21013 ms: Timed out
+Erro na requisição: Failed to connect to 198.50.214.66 port 3129 after 2808 ms: Connection refused
+Erro na requisição: Failed to connect to 68.183.123.144 port 8888 after 21024 ms: Timed out
+Erro na requisição: Failed to connect to 51.38.85.90 port 3128 after 21042 ms: Timed out
+Erro na requisição: Failed to connect to 134.122.79.204 port 8080 after 21038 ms: Timed out
+Erro na requisição: Failed to connect to 165.22.249.69 port 8888 after 4026 ms: Connection refused
+Erro na requisição: Failed to connect to 185.49.56.133 port 80 after 21064 ms: Timed out
+Erro na requisição: Failed to connect to 66.42.99.198 port 3128 after 21050 ms: Timed out
+Erro na requisição: Failed to connect to 164.68.110.122 port 9998 after 21037 ms: Timed out
+Erro na requisição: Failed to connect to 103.217.156.126 port 8080 after 4183 ms: Connection refused
+Erro na requisição: Failed to connect to 209.97.150.168 port 3128 after 21050 ms: Timed out
+Erro na requisição: Failed to connect to 207.180.210.103 port 80 after 21039 ms: Timed out
+Erro na requisição: Failed to connect to 68.183.213.94 port 8888 after 3624 ms: Connection refused
+Erro na requisição: Failed to connect to 206.189.47.30 port 8888 after 3927 ms: Connection refused
+Erro na requisição: Failed to connect to 102.177.105.30 port 80 after 21044 ms: Timed out
+Erro na requisição: Failed to connect to 157.245.3.62 port 3128 after 21045 ms: Timed out
+Erro na requisição: Failed to connect to 78.46.188.22 port 80 after 21042 ms: Timed out
+Erro na requisição: Failed to connect to 185.206.194.106 port 8080 after 21022 ms: Timed out
+Erro na requisição: Failed to connect to 46.4.96.137 port 80 after 3403 ms: Connection refused
+Erro na requisição: Failed to connect to 64.225.10.118 port 9993 after 21037 ms: Timed out
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 95.216.109.125 port 3128 after 21039 ms: Timed out
+Erro na requisição: Failed to connect to 192.248.137.99 port 3128 after 21039 ms: Timed out
+Erro na requisição: Failed to connect to 185.183.19.132 port 80 after 21047 ms: Timed out
+Erro na requisição: Failed to connect to 35.230.35.229 port 8888 after 21039 ms: Timed out
+Erro na requisição: Failed to connect to 167.99.72.47 port 8888 after 21020 ms: Timed out
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 194.5.163.20 port 8080 after 21033 ms: Timed out
+Erro na requisição: Failed to connect to 157.230.255.244 port 8080 after 21024 ms: Timed out
+Erro na requisição: Failed to connect to 64.225.14.211 port 9998 after 21028 ms: Timed out
+Erro na requisição: Received HTTP code 405 from proxy after CONNECT
+Erro na requisição: Failed to connect to 13.57.251.126 port 8888 after 21037 ms: Timed out
+Erro na requisição: Failed to connect to 51.161.116.4 port 3128 after 21047 ms: Timed out
+Erro na requisição: Failed to connect to 206.189.47.30 port 9998 after 3869 ms: Connection refused
+Erro na requisição: Recv failure: Connection was reset
+Erro na requisição: Failed to connect to 103.235.67.190 port 8080 after 21054 ms: Timed out
+Erro na requisição: Failed to connect to 91.108.166.98 port 8080 after 21040 ms: Timed out
+Erro na requisição: Failed to connect to 165.22.213.6 port 8888 after 3893 ms: Connection refused
+Erro na requisição: Failed to connect to 94.232.56.4 port 8080 after 3437 ms: Connection refused
+Erro na requisição: Failed to connect to 45.230.117.2 port 80 after 21024 ms: Timed out
+Erro na requisição: Failed to connect to 49.249.155.8 port 80 after 21064 ms: Timed out
+Erro na requisição: Failed to connect to 64.225.10.111 port 9993 after 2927 ms: Connection refused
+Erro na requisição: Failed to connect to 134.209.60.68 port 8888 after 21039 ms: Timed out
+Erro na requisição: Failed to connect to 51.83.237.222 port 3128 after 21054 ms: Timed out
+Erro na requisição: Failed to connect to 34.83.185.63 port 8888 after 21028 ms: Timed out
+Erro na requisição: Failed to connect to 45.64.99.194 port 80 after 21041 ms: Timed out
+Erro na requisição: Failed to connect to 193.41.88.45 port 80 after 3510 ms: Connection refused
+Erro na requisição: Failed to connect to 192.241.209.82 port 3128 after 3123 ms: Connection refused
+Erro na requisição: Failed to connect to 159.203.91.6 port 8080 after 21045 ms: Timed out
+Erro na requisição: Failed to connect to 123.108.244.103 port 80 after 21046 ms: Timed out
+Erro na requisição: Failed to connect to 186.226.209.122 port 8080 after 21042 ms: Timed out
+Erro na requisição: Failed to connect to 165.22.241.213 port 8888 after 21049 ms: Timed out
+Erro na requisição: Failed to connect to 165.22.249.73 port 8888 after 21034 ms: Timed out
+Erro na requisição: Failed to connect to 161.35.124.109 port 8888 after 21041 ms: Timed out
+Erro na requisição: Failed to connect to 159.203.94.150 port 3128 after 21042 ms: Timed out
+Erro na requisição: Failed to connect to 68.183.71.39 port 8888 after 3355 ms: Connection refused
+Erro na requisição: Failed to connect to 194.124.81.240 port 8080 after 21038 ms: Timed out
+Erro na requisição: Failed to connect to 167.99.249.210 port 8080 after 3336 ms: Connection refused
+Erro na requisição: Failed to connect to 157.230.255.244 port 8888 after 21022 ms: Timed out
+Erro na requisição: Failed to connect to 66.42.99.197 port 3128 after 21047 ms: Timed out
+Erro na requisição: Failed to connect to 167.99.72.47 port 8080 after 21049 ms: Timed out
+Erro na requisição: Failed to connect to 134.122.13.148 port 8888 after 21038 ms: Timed out
+Erro na requisição: Failed to connect to 162.214.92.211 port 3128 after 3109 ms: Connection refused
+Erro na requisição: Failed to connect to 167.99.249.210 port 3128 after 3338 ms: Connection refused
+Erro na requisição: Failed to connect to 51.38.85.90 port 3128 after 21050 ms: Timed out
+Erro na requisição: Failed to connect to 66.42.99.198 port 3128 after 21040 ms: Timed out
+Erro na requisição: Failed to connect to 207.180.210.103 port 80 after 21037 ms: Timed out
+Erro na requisição: Failed to connect to 206.189.47.30 port 8888 after 3880 ms: Connection refused
+Erro na requisição: Failed to connect to 67.205.180.19 port 8888 after 21047 ms: Timed out
+Erro na requisição: Failed to connect to 134.122.79.204 port 8888 after 21040 ms: Timed out
+Erro na requisição: Received HTTP code 400 from proxy after CONNECT
+Erro na requisição: Failed to connect to 165.22.241.213 port 8080 after 21037 ms: Timed out
+Erro na requisição: Failed to connect to 167.71.106.103 port 8080 after 2914 ms: Connection refused
+Erro na requisição: Failed to connect to 162.210.195.86 port 3128 after 21040 ms: Timed out
+Erro na requisição: Failed to connect to 35.199.167.16 port 8888 after 21050 ms: Timed out
+Erro na requisição: Failed to connect to 207.180.210.103 port 8080 after 21044 ms: Timed out
+Erro na requisição: Failed to connect to 206.189.47.30 port 8080 after 3891 ms: Connection refused
+Erro na requisição: Failed to connect to 66.42.98.228 port 3128 after 3237 ms: Connection refused
+Erro na requisição: Received HTTP code 405 from proxy after CONNECT
+Erro na requisição: Failed to connect to 162.214.92.211 port 8080 after 3183 ms: Connection refused
+Erro na requisição: Failed to connect to 185.14.112.25 port 3128 after 21041 ms: Timed out
+Erro na requisição: Failed to connect to 165.22.249.69 port 8080 after 3873 ms: Connection refused
+Erro na requisição: Failed to connect to 51.222.10.232 port 3128 after 2776 ms: Connection refused
+Erro na requisição: Failed to connect to 67.205.180.19 port 8080 after 21022 ms: Timed out
+Erro na requisição: Failed to connect to 45.235.196.40 port 8080 after 21027 ms: Timed out
+Erro na requisição: Failed to connect to 209.97.150.168 port 8080 after 21039 ms: Timed out
+Erro na requisição: Failed to connect to 162.214.92.211 port 8888 after 3132 ms: Connection refused
+Erro na requisição: Failed to connect to 165.22.249.73 port 8080 after 21040 ms: Timed out
+Erro na requisição: Failed to connect to 206.189.47.30 port 3128 after 3872 ms: Connection refused
+Erro na requisição: Failed to connect to 134.122.79.204 port 3128 after 21047 ms: Timed out
+Erro na requisição: Failed to connect to 167.71.106.103 port 3128 after 21046 ms: Timed out
+Erro na requisição: Failed to connect to 162.210.195.86 port 8888 after 21037 ms: Timed out
+Erro na requisição: Failed to connect to 198.199.86.11 port 8888 after 4237 ms: Connection refused

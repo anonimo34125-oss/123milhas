@@ -1,0 +1,6 @@
+{
+    "require": {
+        "geocoder-php/geocoder": "^4.2",
+        "geocoder-php/google-maps-provider": "^5.1"
+    }
+}

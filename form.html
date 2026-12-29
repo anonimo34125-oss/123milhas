@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Formulário de Reserva de Passagens</title>
+  <link rel="stylesheet" href="https://unpkg.com/autocomplete.js/dist/autocomplete.min.css">
+  <style>
+    /* Estilos CSS para o formulário */
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    .form-container {
+      max-width: 400px;
+      margin: 0 auto;
+    }
+
+    .form-title {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    .form-group input[type="text"],
+    .form-group input[type="date"],
+    .form-group select {
+      width: 100%;
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    .form-group .date-input {
+      position: relative;
+    }
+
+    .form-group .date-input i {
+      position: absolute;
+      top: 50%;
+      right: 10px;
+      transform: translateY(-50%);
+      cursor: pointer;
+    }
+
+    .form-group .passengers-input {
+      display: flex;
+      align-items: center;
+    }
+
+    .passengers-input label {
+      margin-right: 10px;
+    }
+
+    .passengers-input button {
+      background-color: #ccc;
+      border: none;
+      color: #333;
+      padding: 5px 10px;
+      cursor: pointer;
+    }
+
+    .form-group .submit-button {
+      text-align: center;
+    }
+
+    .submit-button button {
+      background-color: #4CAF50;
+      border: none;
+      color: #fff;
+      padding: 10px 20px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <h2 class="form-title">Reserva de Passagens</h2>
+    <form>
+      <div class="form-group">
+        <label for="origem">Origem</label>
+        <input type="text" id="origem" name="origem" placeholder="Digite a origem">
+      </div>
+      <div class="form-group">
+        <label for="destino">Destino</label>
+        <input type="text" id="destino" name="destino" placeholder="Digite o destino">
+      </div>
+      <div class="form-group">
+        <label for="data-ida">Data de Ida</label>
+        <div class="date-input">
+          <input type="date" id="data-ida" name="data-ida">
+          <i class="fa fa-calendar"></i>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="data-volta">Data de Volta</label>
+        <div class="date-input">
+          <input type="date" id="data-volta" name="data-volta">
+          <i class="fa fa-calendar"></i>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="passageiros">Passageiros</label>
+        <div class="passengers-input">
+          <label for="adulto">Adulto:</label>
+          <button type="button" class="passenger-btn" id="adulto-minus">-</button>
+          <span id="adulto-count">0</span>
+          <button type="button" class="passenger-btn" id="adulto-plus">+</button>
+        </div>
+        <div class="passengers-input">
+          <label for="crianca">Criança:</label>
+          <button type="button" class="passenger-btn" id="crianca-minus">-</button>
+          <span id="crianca-count">0</span>
+          <button type="button" class="passenger-btn" id="crianca-plus">+</button>
+        </div>
+        <div class="passengers-input">
+          <label for="bebe">Bebê:</label>
+          <button type="button" class="passenger-btn" id="bebe-minus">-</button>
+          <span id="bebe-count">0</span>
+          <button type="button" class="passenger-btn" id="bebe-plus">+</button>
+        </div>
+      </div>
+      <div class="form-group submit-button">
+        <button type="submit">Buscar</button>
+      </div>
+    </form>
+  </div>
+
+  <script src="https://unpkg.com/autocomplete.js/dist/autocomplete.min.js"></script>
+  <script>
+    // JavaScript para o controle dos botões de passageiros
+    const adultoCount = document.getElementById('adulto-count');
+    const adultoMinusBtn = document.getElementById('adulto-minus');
+    const adultoPlusBtn = document.getElementById('adulto-plus');
+    let adultoPassageiros = 0;
+
+    const criancaCount = document.getElementById('crianca-count');
+    const criancaMinusBtn = document.getElementById('crianca-minus');
+    const criancaPlusBtn = document.getElementById('crianca-plus');
+    let criancaPassageiros = 0;
+
+    const bebeCount = document.getElementById('bebe-count');
+    const bebeMinusBtn = document.getElementById('bebe-minus');
+    const bebePlusBtn = document.getElementById('bebe-plus');
+    let bebePassageiros = 0;
+
+    adultoMinusBtn.addEventListener('click', () => {
+      if (adultoPassageiros > 0) {
+        adultoPassageiros--;
+        adultoCount.textContent = adultoPassageiros;
+      }
+    });
+
+    adultoPlusBtn.addEventListener('click', () => {
+      adultoPassageiros++;
+      adultoCount.textContent = adultoPassageiros;
+    });
+
+    criancaMinusBtn.addEventListener('click', () => {
+      if (criancaPassageiros > 0) {
+        criancaPassageiros--;
+        criancaCount.textContent = criancaPassageiros;
+      }
+    });
+
+    criancaPlusBtn.addEventListener('click', () => {
+      criancaPassageiros++;
+      criancaCount.textContent = criancaPassageiros;
+    });
+
+    bebeMinusBtn.addEventListener('click', () => {
+      if (bebePassageiros > 0) {
+        bebePassageiros--;
+        bebeCount.textContent = bebePassageiros;
+      }
+    });
+
+    bebePlusBtn.addEventListener('click', () => {
+      bebePassageiros++;
+      bebeCount.textContent = bebePassageiros;
+    });
+
+    // Autocomplete para os campos de origem e destino
+    const origemInput = document.getElementById('origem');
+    const destinoInput = document.getElementById('destino');
+
+    const aeroportos = [
+      'Aeroporto 1',
+      'Aeroporto 2',
+      'Aeroporto 3',
+      // Adicione mais aeroportos disponíveis aqui
+    ];
+
+    autocomplete(origemInput, aeroportos);
+    autocomplete(destinoInput, aeroportos);
+
+    function autocomplete(input, arr) {
+      let currentFocus;
+
+      input.addEventListener('input', function(e) {
+        const value = this.value;
+
+        closeAllLists();
+
+        if (!value) {
+          return false;
+        }
+
+        currentFocus = -1;
+
+        const suggestionsContainer = document.createElement('div');
+        suggestionsContainer.setAttribute('class', 'autocomplete-items');
+        this.parentNode.appendChild(suggestionsContainer);
+
+        for (let i = 0; i < arr.length; i++) {
+          if (arr[i].toUpperCase().includes(value.toUpperCase())) {
+            const suggestion = document.createElement('div');
+            suggestion.innerHTML = "<strong>" + arr[i].substr(0, value.length) + "</strong>";
+            suggestion.innerHTML += arr[i].substr(value.length);
+            suggestion.innerHTML += "<input type='hidden' value='" + arr[i] + "'>";
+
+            suggestion.addEventListener('click', function(e) {
+              input.value = this.getElementsByTagName('input')[0].value;
+              closeAllLists();
+            });
+
+            suggestionsContainer.appendChild(suggestion);
+          }
+        }
+      });
+
+      input.addEventListener('keydown', function(e) {
+        const suggestions = document.getElementsByClassName('autocomplete-items')[0];
+
+        if (suggestions) {
+          const suggestionItems = suggestions.getElementsByTagName('div');
+
+          if (e.keyCode === 40) {
+            currentFocus++;
+            setActiveSuggestion(suggestionItems);
+          } else if (e.keyCode === 38) {
+            currentFocus--;
+            setActiveSuggestion(suggestionItems);
+          } else if (e.keyCode === 13) {
+            e.preventDefault();
+            if (currentFocus > -1) {
+              if (suggestionItems) {
+                suggestionItems[currentFocus].click();
+              }
+            }
+          }
+        }
+      });
+
+      function setActiveSuggestion(items) {
+        if (!items) {
+          return false;
+        }
+
+        removeActiveSuggestion(items);
+
+        if (currentFocus >= items.length) {
+          currentFocus = 0;
+        }
+
+        if (currentFocus < 0) {
+          currentFocus = items.length - 1;
+        }
+
+        items[currentFocus].classList.add('autocomplete-active');
+      }
+
+      function removeActiveSuggestion(items) {
+        for (let i = 0; i < items.length; i++) {
+          items[i].classList.remove('autocomplete-active');
+        }
+      }
+
+      function closeAllLists(elmnt) {
+        const suggestions = document.getElementsByClassName('autocomplete-items');
+        for (let i = 0; i < suggestions.length; i++) {
+          if (elmnt !== suggestions[i] && elmnt !== input) {
+            suggestions[i].parentNode.removeChild(suggestions[i]);
+          }
+        }
+      }
+
+      document.addEventListener('click', function(e) {
+        closeAllLists(e.target);
+      });
+    }
+  </script>
+</body>
+</html>

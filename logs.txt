@@ -1,0 +1,7 @@
+Origem - Lat: , Lng: 
+Destino - Lat: , Lng: 
+Origem - Lat: , Lng: 
+Destino - Lat: , Lng: 
+Distância:  metros
+Distância:  metros
+Distância:  metros
