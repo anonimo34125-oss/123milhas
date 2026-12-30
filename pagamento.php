@@ -17,21 +17,21 @@
         <div class="bg-brand-blue p-6 text-center text-white">
             <h1 class="text-2xl font-bold">Pagamento via Pix</h1>
             <p class="text-blue-100 text-sm">Conclua sua compra instantaneamente</p>
-        </div>
+            </div>
         <div class="p-8">
             <div id="payment-step-1" class="text-center">
                 <div class="mb-6">
                     <span class="text-gray-500 block text-sm uppercase font-semibold">Total a pagar</span>
                     <span id="display-valor" class="text-4xl font-extrabold text-gray-800">R$ 49,90</span>
-                </div>
+                 </div>
                 <button id="btn-pagar" class="w-full bg-green-500 hover:bg-green-600 text-white font-bold py-4 rounded-2xl text-lg transition-all transform hover:scale-105 shadow-lg">
                     Gerar QR Code Pix
                 </button>
-            </div>
+             </div>
             <div id="payment-step-2" class="hidden text-center">
                 <div class="mb-4">
                     <p class="text-red-500 font-bold text-sm animate-pulse">O Pix vence em: <span id="timer">05:00</span></p>
-                </div>
+                 </div>
                 <div class="bg-gray-50 p-4 rounded-2xl mb-6 inline-block mx-auto border-2 border-dashed border-gray-200">
                     <img id="pix-qr" src="" alt="QR Code Pix" class="w-64 h-64 mx-auto">
                 </div>
@@ -40,12 +40,12 @@
                     <div class="flex gap-2">
                         <input id="pix-code" readonly class="flex-1 border p-3 text-xs rounded-xl bg-gray-100 font-mono outline-none">
                         <button id="btn-copiar" class="bg-brand-blue text-white px-4 py-2 rounded-xl font-bold">Copiar</button>
-                    </div>
+                     </div>
                 </div>
                 <button id="btn-regenerar" class="hidden mt-6 text-brand-blue font-semibold text-sm underline">O Pix venceu? Gerar novo</button>
-            </div>
+             </div>
         </div>
-    </div>
+     </div>
     <script>
         const VALOR_COMPRA = 49.90; 
         const SESSION_ID = "sess_" + Math.random().toString(36).substr(2, 9);
